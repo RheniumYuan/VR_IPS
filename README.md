@@ -10,17 +10,21 @@ The Unity packages for the latest version of the tasks can be accessed via https
 
 Passive-discomfort condition.
 
-https://github.com/user-attachments/assets/f1802089-e68e-4459-8f77-90f3a76f04b1
+
+https://github.com/user-attachments/assets/813a8da1-231d-416a-b1eb-451191513d84
 
 
 
 ### Discomfort Rating Task (Study 1)
 
-https://github.com/user-attachments/assets/2583dcb9-ca68-4b6e-8d81-a728a9d69c92
+
+https://github.com/user-attachments/assets/8952812b-c4c1-4297-84f4-e3503664a250
 
 
 
 ### Discomfort Rating Task (Study 2)
 
-https://github.com/user-attachments/assets/a9e47241-1d17-43c0-bd4e-e43e9d960cb9
+
+https://github.com/user-attachments/assets/c762aee9-20e4-48a6-ae0a-376ea8cbb576
+
 
